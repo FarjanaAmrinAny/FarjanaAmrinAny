@@ -51,3 +51,11 @@
     <img src="./pin-4.png" width="49%" alt="Usb-activity-monitor" />
   </a>
 </p>
+
+
+
+<p align="center">
+  <a href="https://farjanaamrinany.github.io">
+    <img src="https://img.shields.io/badge/🎮_Play_Cyber_Arcade-7c3aed?style=for-the-badge" alt="Play Cyber Arcade" />
+  </a>
+</p>
